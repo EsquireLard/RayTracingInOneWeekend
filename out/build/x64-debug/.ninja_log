@@ -1,0 +1,10 @@
+# ninja log v6
+8	781	7832821523475616	CMakeFiles/RayTracingInOneWeekend.dir/RayTracingInOneWeekend.cpp.obj	e66aee6be38aa99
+781	1030	7832821531207548	RayTracingInOneWeekend.exe	9f49edfc07ceece8
+88	849	7832821676863409	CMakeFiles/RayTracingInOneWeekend.dir/RayTracingInOneWeekend.cpp.obj	e66aee6be38aa99
+850	985	7832821684478389	RayTracingInOneWeekend.exe	9f49edfc07ceece8
+64	85	7832821789172117	clean	8c45b54705a541e8
+22	905	7832821789671758	CMakeFiles/RayTracingInOneWeekend.dir/RayTracingInOneWeekend.cpp.obj	e66aee6be38aa99
+905	1016	7832821798506162	RayTracingInOneWeekend.exe	9f49edfc07ceece8
+117	841	7832822155920646	CMakeFiles/RayTracingInOneWeekend.dir/RayTracingInOneWeekend.cpp.obj	e66aee6be38aa99
+842	954	7832822163158608	RayTracingInOneWeekend.exe	9f49edfc07ceece8

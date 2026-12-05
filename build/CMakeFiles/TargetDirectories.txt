@@ -1,0 +1,3 @@
+C:/Coding/Misc/Study/RayTracing/RayTracingInOneWeekend/build/CMakeFiles/RayTracingInOneWeekend.dir
+C:/Coding/Misc/Study/RayTracing/RayTracingInOneWeekend/build/CMakeFiles/ALL_BUILD.dir
+C:/Coding/Misc/Study/RayTracing/RayTracingInOneWeekend/build/CMakeFiles/ZERO_CHECK.dir
